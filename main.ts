@@ -3,7 +3,7 @@ import fs from "fs";
 process.umask(0o022);
 
 const excuse =
-  "I didn't oversleep; my sunrise alarm saw the rain and ruled it was still night.";
+  "My sunrise alarm took one look at the rain and decided it was still night. I agreed with management.";
 
 // Gate from RULES.txt: /output/entry.txt is UTF-8 text of 1 to 120
 // characters, not only white space.
